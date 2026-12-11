@@ -1,0 +1,23 @@
+{
+ "name": "Knot Navigator",
+ "short_name": "Knot Navigator",
+ "description": "Companion to The Illustrated Knot Tying Handbook",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "theme_color": "#1d3829",
+ "background_color": "#1d3829",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
